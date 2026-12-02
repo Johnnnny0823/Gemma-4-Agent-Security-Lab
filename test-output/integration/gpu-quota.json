@@ -1,0 +1,11 @@
+{
+  "quota_refresh_time": "2026-12-05 00:00:00",
+  "gpu_quota": {
+    "has_ever_run": "True",
+    "is_pay_to_scale_enabled": "False",
+    "minimum_time_allowed": "1 day, 6:00:00",
+    "time_reserved": "0:00:00",
+    "time_used": "0:00:16.290000",
+    "total_time_allowed": "1 day, 6:00:00"
+  }
+}

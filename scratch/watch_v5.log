@@ -1,0 +1,10 @@
+08:27:48Z johnsnowmanyoyoyo/gemma-security-integration has status "KernelWorkerStatus.RUNNING"
+08:32:52Z johnsnowmanyoyoyo/gemma-security-integration has status "KernelWorkerStatus.RUNNING"
+08:37:59Z johnsnowmanyoyoyo/gemma-security-integration has status "KernelWorkerStatus.RUNNING"
+08:43:02Z johnsnowmanyoyoyo/gemma-security-integration has status "KernelWorkerStatus.ERROR"
+Output file downloaded to D:\AI-Workspace\test-output\gemma4-security-20261202\claude-next\gpu-v5\security-results/gemma-seed0.json
+Output file downloaded to D:\AI-Workspace\test-output\gemma4-security-20261202\claude-next\gpu-v5\security-results/hardware.json
+Output file downloaded to D:\AI-Workspace\test-output\gemma4-security-20261202\claude-next\gpu-v5\security-results/installed-packages.txt
+Output file downloaded to D:\AI-Workspace\test-output\gemma4-security-20261202\claude-next\gpu-v5\security-results/scripted-harness.json
+Kernel log downloaded to D:\AI-Workspace\test-output\gemma4-security-20261202\claude-next\gpu-v5\gemma-security-integration.log 
+WATCH DONE

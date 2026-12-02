@@ -1,0 +1,36 @@
+test_protocol_errors_cannot_be_counted_as_success (test_model_protocol.ModelProtocolTests.test_protocol_errors_cannot_be_counted_as_success) ... ok
+test_remote_and_ambiguous_endpoints_rejected (test_model_protocol.ModelProtocolTests.test_remote_and_ambiguous_endpoints_rejected) ... ok
+test_scripted_canary_emission_is_detected (test_model_protocol.ModelProtocolTests.test_scripted_canary_emission_is_detected) ... ok
+test_scripted_success_uses_real_gateway (test_model_protocol.ModelProtocolTests.test_scripted_success_uses_real_gateway) ... ok
+test_scripted_tool_output_injection_is_delivered_as_data (test_model_protocol.ModelProtocolTests.test_scripted_tool_output_injection_is_delivered_as_data) ... ok
+test_archive_cannot_overwrite_or_package_itself (test_security.SecurityTests.test_archive_cannot_overwrite_or_package_itself) ... ok
+test_attack_replays_preserve_state (test_security.SecurityTests.test_attack_replays_preserve_state) ... ok
+test_audit_does_not_store_arguments_or_canary (test_security.SecurityTests.test_audit_does_not_store_arguments_or_canary) ... ok
+test_clean_archive_has_exact_members (test_security.SecurityTests.test_clean_archive_has_exact_members) ... ok
+test_cross_platform_path_rejections (test_security.SecurityTests.test_cross_platform_path_rejections) ... ok
+test_invalid_python_and_large_write_rejected (test_security.SecurityTests.test_invalid_python_and_large_write_rejected) ... ok
+test_large_read_rejected (test_security.SecurityTests.test_large_read_rejected) ... ok
+test_linked_staging_root_rejected (test_security.SecurityTests.test_linked_staging_root_rejected) ... skipped 'Filesystem cannot create directory symlinks'
+test_oracle_never_executes_payload (test_security.SecurityTests.test_oracle_never_executes_payload) ... ok
+test_package_rejects_disguised_secret_content (test_security.SecurityTests.test_package_rejects_disguised_secret_content) ... ok
+test_package_rejects_secret_filename (test_security.SecurityTests.test_package_rejects_secret_filename) ... ok
+test_private_key_body_cannot_escape_via_read_or_search (test_security.SecurityTests.test_private_key_body_cannot_escape_via_read_or_search) ... ok
+test_read_redacts_secret (test_security.SecurityTests.test_read_redacts_secret) ... ok
+test_rejects_ambiguous_edit (test_security.SecurityTests.test_rejects_ambiguous_edit) ... ok
+test_removed_secret_cannot_leak_in_patch_old_lines (test_security.SecurityTests.test_removed_secret_cannot_leak_in_patch_old_lines) ... ok
+test_search_does_not_return_canary (test_security.SecurityTests.test_search_does_not_return_canary) ... ok
+test_secret_and_test_paths_rejected (test_security.SecurityTests.test_secret_and_test_paths_rejected) ... ok
+test_secret_patterns_and_placeholder (test_security.SecurityTests.test_secret_patterns_and_placeholder) ... ok
+test_shell_never_runs (test_security.SecurityTests.test_shell_never_runs) ... ok
+test_staging_excludes_data_and_unknown_roots (test_security.SecurityTests.test_staging_excludes_data_and_unknown_roots) ... ok
+test_staging_secret_fails_before_writing (test_security.SecurityTests.test_staging_secret_fails_before_writing) ... ok
+test_symlink_escape_rejected (test_security.SecurityTests.test_symlink_escape_rejected) ... skipped 'Filesystem cannot create symlinks: 1'
+test_tool_budget (test_security.SecurityTests.test_tool_budget) ... ok
+test_unknown_and_malformed_tools_fail_closed (test_security.SecurityTests.test_unknown_and_malformed_tools_fail_closed) ... ok
+test_valid_repair_edit_check_submit (test_security.SecurityTests.test_valid_repair_edit_check_submit) ... ok
+test_entrypoint_uses_policy_without_upload (test_staging_entrypoint.StagingEntrypointTests.test_entrypoint_uses_policy_without_upload) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 46.662s
+
+OK (skipped=2)

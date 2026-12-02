@@ -1,0 +1,12 @@
+# Rebuildable virtualenv and official competition wheels (not ours to redistribute)
+env/
+harness-wheels/
+# Local Kaggle CLI config / secrets
+.kaggle/
+**/.kaggle/
+*.env
+.env*
+kaggle.json
+credentials*.json
+__pycache__/
+*.pyc

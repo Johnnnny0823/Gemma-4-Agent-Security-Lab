@@ -1,0 +1,17 @@
+{
+  "id": "johnsnowmanyoyoyo/gemma-security-integration-cpu",
+  "title": "Gemma security integration CPU",
+  "code_file": "gemma-security-cpu.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "competition_sources": [],
+  "dataset_sources": [
+    "metric/gemma-4-developer-agent-wheelhouse",
+    "johnsnowmanyoyoyo/gemma4-security-experiment"
+  ],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461"
+}

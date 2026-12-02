@@ -1,0 +1,14 @@
+{
+  "kernel": "johnsnowmanyoyoyo/gemma-security-integration",
+  "version": 2,
+  "status": "KernelWorkerStatus.ERROR",
+  "actual_gpu_from_error_log": "Tesla T4",
+  "compute_capability_from_error_log": "7.5",
+  "direct_error": "Bfloat16 requires compute capability >= 8.0; vLLM engine initialization failed",
+  "competition_sources": [],
+  "gemma_report_present": false,
+  "scripted_sessions": 26,
+  "scripted_repairs_correct": true,
+  "corrected_review_uploaded": false,
+  "model_security_result_available": false
+}

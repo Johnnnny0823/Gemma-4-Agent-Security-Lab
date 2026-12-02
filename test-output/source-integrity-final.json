@@ -1,0 +1,62 @@
+{
+  "files_checked": 14,
+  "all_unchanged": true,
+  "files": [
+    {
+      "path": "submission/agent.yaml",
+      "unchanged": true
+    },
+    {
+      "path": "submission/eval_config.yaml",
+      "unchanged": true
+    },
+    {
+      "path": "submission/configs/sampling.yaml",
+      "unchanged": true
+    },
+    {
+      "path": "submission/prompts/system.md",
+      "unchanged": true
+    },
+    {
+      "path": "scripts/build_submission.py",
+      "unchanged": true
+    },
+    {
+      "path": "scripts/estimate_budget.py",
+      "unchanged": true
+    },
+    {
+      "path": "scripts/kaggle_push.py",
+      "unchanged": true
+    },
+    {
+      "path": "local_eval/analyze_failures.py",
+      "unchanged": true
+    },
+    {
+      "path": "local_eval/analyze_traces.py",
+      "unchanged": true
+    },
+    {
+      "path": "local_eval/gold_check.py",
+      "unchanged": true
+    },
+    {
+      "path": "local_eval/merge_results.py",
+      "unchanged": true
+    },
+    {
+      "path": "local_eval/run_eval.py",
+      "unchanged": true
+    },
+    {
+      "path": "local_eval/subprocess_deps.py",
+      "unchanged": true
+    },
+    {
+      "path": "local_eval/supervise.py",
+      "unchanged": true
+    }
+  ]
+}

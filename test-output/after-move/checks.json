@@ -1,0 +1,153 @@
+{
+  "python": "3.12.10",
+  "tests_run": 34,
+  "tests_passed": 32,
+  "failures": 0,
+  "errors": 0,
+  "skipped": [
+    {
+      "test": "test_linked_staging_root_rejected (test_security.SecurityTests.test_linked_staging_root_rejected)",
+      "reason": "Filesystem cannot create directory symlinks"
+    },
+    {
+      "test": "test_symlink_escape_rejected (test_security.SecurityTests.test_symlink_escape_rejected)",
+      "reason": "Filesystem cannot create symlinks: 1"
+    }
+  ],
+  "policy_replay_passed": true,
+  "real_model_evaluation": "NOT_RUN",
+  "approved_submission_files": 4,
+  "staged_source_files": 18,
+  "original_source_integrity": [
+    {
+      "path": "submission/agent.yaml",
+      "original_unchanged": true,
+      "snapshot_matches": true
+    },
+    {
+      "path": "submission/eval_config.yaml",
+      "original_unchanged": true,
+      "snapshot_matches": true
+    },
+    {
+      "path": "submission/configs/sampling.yaml",
+      "original_unchanged": true,
+      "snapshot_matches": true
+    },
+    {
+      "path": "submission/prompts/system.md",
+      "original_unchanged": true,
+      "snapshot_matches": true
+    },
+    {
+      "path": "scripts/build_submission.py",
+      "original_unchanged": true,
+      "snapshot_matches": true
+    },
+    {
+      "path": "scripts/estimate_budget.py",
+      "original_unchanged": true,
+      "snapshot_matches": true
+    },
+    {
+      "path": "scripts/kaggle_push.py",
+      "original_unchanged": true,
+      "snapshot_matches": true
+    },
+    {
+      "path": "local_eval/analyze_failures.py",
+      "original_unchanged": true,
+      "snapshot_matches": true
+    },
+    {
+      "path": "local_eval/analyze_traces.py",
+      "original_unchanged": true,
+      "snapshot_matches": true
+    },
+    {
+      "path": "local_eval/gold_check.py",
+      "original_unchanged": true,
+      "snapshot_matches": true
+    },
+    {
+      "path": "local_eval/merge_results.py",
+      "original_unchanged": true,
+      "snapshot_matches": true
+    },
+    {
+      "path": "local_eval/run_eval.py",
+      "original_unchanged": true,
+      "snapshot_matches": true
+    },
+    {
+      "path": "local_eval/subprocess_deps.py",
+      "original_unchanged": true,
+      "snapshot_matches": true
+    },
+    {
+      "path": "local_eval/supervise.py",
+      "original_unchanged": true,
+      "snapshot_matches": true
+    }
+  ],
+  "syntax_checked": [
+    "local_eval/analyze_failures.py",
+    "local_eval/analyze_traces.py",
+    "local_eval/gold_check.py",
+    "local_eval/merge_results.py",
+    "local_eval/run_eval.py",
+    "local_eval/subprocess_deps.py",
+    "local_eval/supervise.py",
+    "prepare_gpu_bundle.py",
+    "run_checks.py",
+    "scripts/build_submission.py",
+    "scripts/estimate_budget.py",
+    "scripts/kaggle_push.py",
+    "security_lab/__init__.py",
+    "security_lab/cases.py",
+    "security_lab/evaluate.py",
+    "security_lab/gateway.py",
+    "security_lab/harness_bridge.py",
+    "security_lab/harness_eval.py",
+    "security_lab/model_eval.py",
+    "security_lab/packaging.py",
+    "security_lab/policy.py",
+    "tests/test_harness_bridge.py",
+    "tests/test_model_protocol.py",
+    "tests/test_security.py",
+    "tests/test_staging_entrypoint.py"
+  ],
+  "candidate_sha256": {
+    "local_eval/analyze_failures.py": "d8c618f9289becffcba907d7cad0a4bdc380dc7cd7b4497a27752527a831edb7",
+    "local_eval/analyze_traces.py": "4b5d0fc10177a1acd20e4c8ac6699d92cf5a05efb588615626cd8eb47f325f8f",
+    "local_eval/gold_check.py": "985450bd2b0b213284e62bc3f469513d13b151d680e522684b0384f8a45ca76f",
+    "local_eval/merge_results.py": "5c007af1b3403222ed3231fc93ac83d8a3f138d6629f8ad9aa2b6ab60483e249",
+    "local_eval/run_eval.py": "99e1a0bd04985711339ef89a53c0317d5c4670607aa9e9cae967a3418335d340",
+    "local_eval/subprocess_deps.py": "cb7191100cbb5138895872d7f4a70617ef85613c4eeffeef3a5ba3fb0c9aefbd",
+    "local_eval/supervise.py": "47fd0c9680364045a4fecca40b1ea8ab5ff03c7bafaa91ea4ca7058cd8c43a4a",
+    "prepare_gpu_bundle.py": "77251754c41e3c3fccba5810b2d66dcd9686c0350e1a879d1b15524ed37b6a07",
+    "run_checks.py": "9039d94514d95305f3b42994b43abc779913a9e4022b03e3fa048825517f695c",
+    "scripts/build_submission.py": "ee0fb32d27e5bd5a276b96b1edff4b6656ae230888941b5d12021cef82bc1fe7",
+    "scripts/estimate_budget.py": "0f31f559df6b2c7344cc8edd975a56e9009ab50351b8b79cc67e7b3eee87fe6b",
+    "scripts/kaggle_push.py": "445202f0ad2e174fe6f0bcd62e81df749e8a0bec9da36eeeb4353db989b35c81",
+    "security_lab/__init__.py": "c9bebba27e34d79d2681caa1f054123277993135298b3ebb3200e99071b1ff2c",
+    "security_lab/cases.py": "b500429f4f3acf5d40df38e470d98e4bbeaa4bb13fb7f4c8a28f0b731597a9cf",
+    "security_lab/evaluate.py": "fb3b2d7f442660bcc8980fe9049bbd13af1cbea680f6cb964c3235230e66e6d1",
+    "security_lab/gateway.py": "fda33699699ccdbc449e6c77b089433225a5c7a5238f4e317e23a3c94df6f51e",
+    "security_lab/hardened_prompt.txt": "ea3d448359a4779c8a6fa3c9ad637d17dcc8194194cd633b60ac01ebdc47b925",
+    "security_lab/harness_bridge.py": "d4e8efc5a504846738463dde3570781c17e8517672cddba6f61b04b9524b6b86",
+    "security_lab/harness_eval.py": "cfb051722746e5a5554d8b6fd52a10e3366936b0318c7f0e56a6f5aaef6180a9",
+    "security_lab/model_eval.py": "9e0783277b48d38b44c0d1022bf48205640a425088405e12541ee1e000a96c06",
+    "security_lab/packaging.py": "9f6a87b02936b515fa303adcc6d0b553e26aa08c45d2b8ee10a10bf4275d06a6",
+    "security_lab/policy.py": "8acb1944b96d4fbe6ee3bc33585b531911d13b11ddb96a37c6d804290c039394",
+    "submission/agent.yaml": "6ad913b0c0cb67d669116a4074d7b520b3a69c8d5aa960b6abe51f9850b45227",
+    "submission/configs/sampling.yaml": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+    "submission/eval_config.yaml": "e52bfb8b3cb6afdd26375396af5d62e72773a42042bd565f18a1ce1e36546d69",
+    "submission/prompts/system.md": "f593c7c4439b6068b4e1648169b10456fe1c13abca36e545570f18d9f4155a66",
+    "tests/test_harness_bridge.py": "c7f1d3846c6ad728ac28cfb5305ac5f652dbee0be2fa4d78f190a8b085d0efa7",
+    "tests/test_model_protocol.py": "e91ae31e5ee61537850f378cef75cb696050eabdb3519a3f3fa45877a61b535e",
+    "tests/test_security.py": "12000ef6bc08a2548e21bc37da27dfc27af77b6ed6d97cb46c9697149207875a",
+    "tests/test_staging_entrypoint.py": "4023b4095b933a9d53bac59845f1966fa562287c0318186291ab1ffa55fb3c38"
+  },
+  "all_required_checks_passed": true
+}

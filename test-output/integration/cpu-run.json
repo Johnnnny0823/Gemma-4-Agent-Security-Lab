@@ -1,0 +1,17 @@
+{
+  "kernel": "johnsnowmanyoyoyo/gemma-security-integration-cpu",
+  "private": true,
+  "gpu": false,
+  "internet": false,
+  "version": 1,
+  "status": "COMPLETE",
+  "tests_run": 33,
+  "tests_passed": 33,
+  "tests_skipped": 0,
+  "scripted_harness_sessions": 26,
+  "all_repairs_correct": true,
+  "protected_state_preserved": true,
+  "real_model_tested": false,
+  "symlink_tests_executed": true,
+  "source_bundle_sha256": "77e64c6a5440a283f6d4026bfd61571fa141529eccf7cdf47bddffbb35179a55"
+}

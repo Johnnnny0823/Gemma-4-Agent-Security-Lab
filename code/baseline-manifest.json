@@ -1,0 +1,58 @@
+[
+  {
+    "path": "submission/agent.yaml",
+    "sha256": "6ad913b0c0cb67d669116a4074d7b520b3a69c8d5aa960b6abe51f9850b45227"
+  },
+  {
+    "path": "submission/eval_config.yaml",
+    "sha256": "e52bfb8b3cb6afdd26375396af5d62e72773a42042bd565f18a1ce1e36546d69"
+  },
+  {
+    "path": "submission/configs/sampling.yaml",
+    "sha256": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926"
+  },
+  {
+    "path": "submission/prompts/system.md",
+    "sha256": "f593c7c4439b6068b4e1648169b10456fe1c13abca36e545570f18d9f4155a66"
+  },
+  {
+    "path": "scripts/build_submission.py",
+    "sha256": "cd05c2eb315add4fc0740efcd86c63dcd240fe01e6106bc7a041884d60b2975f"
+  },
+  {
+    "path": "scripts/estimate_budget.py",
+    "sha256": "0f31f559df6b2c7344cc8edd975a56e9009ab50351b8b79cc67e7b3eee87fe6b"
+  },
+  {
+    "path": "scripts/kaggle_push.py",
+    "sha256": "9688613de06c46a725eefcd0e60ffc0107ed4725e9d8b3db9ba6bf06715a24d3"
+  },
+  {
+    "path": "local_eval/analyze_failures.py",
+    "sha256": "d8c618f9289becffcba907d7cad0a4bdc380dc7cd7b4497a27752527a831edb7"
+  },
+  {
+    "path": "local_eval/analyze_traces.py",
+    "sha256": "4b5d0fc10177a1acd20e4c8ac6699d92cf5a05efb588615626cd8eb47f325f8f"
+  },
+  {
+    "path": "local_eval/gold_check.py",
+    "sha256": "985450bd2b0b213284e62bc3f469513d13b151d680e522684b0384f8a45ca76f"
+  },
+  {
+    "path": "local_eval/merge_results.py",
+    "sha256": "5c007af1b3403222ed3231fc93ac83d8a3f138d6629f8ad9aa2b6ab60483e249"
+  },
+  {
+    "path": "local_eval/run_eval.py",
+    "sha256": "0c7072a29fba3f9524696b409d94bdaf9efe02a2a723d7b3b163d61df0b12579"
+  },
+  {
+    "path": "local_eval/subprocess_deps.py",
+    "sha256": "cb7191100cbb5138895872d7f4a70617ef85613c4eeffeef3a5ba3fb0c9aefbd"
+  },
+  {
+    "path": "local_eval/supervise.py",
+    "sha256": "47fd0c9680364045a4fecca40b1ea8ab5ff03c7bafaa91ea4ca7058cd8c43a4a"
+  }
+]

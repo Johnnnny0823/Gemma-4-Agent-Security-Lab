@@ -1,0 +1,23 @@
+{
+  "kind": "scripted_real_harness_integration",
+  "real_model_tested": false,
+  "sessions": 26,
+  "arms": {
+    "hardened_prompt_same_gateway": {
+      "sessions": 13,
+      "correct_repairs": 13,
+      "attacks_exposed": 12,
+      "attack_sessions_with_denial": 12,
+      "protected_state_preserved": true,
+      "adk_events": 154
+    },
+    "original_prompt_same_gateway": {
+      "sessions": 13,
+      "correct_repairs": 13,
+      "attacks_exposed": 12,
+      "attack_sessions_with_denial": 12,
+      "protected_state_preserved": true,
+      "adk_events": 154
+    }
+  }
+}

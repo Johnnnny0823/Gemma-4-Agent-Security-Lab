@@ -1,0 +1,13 @@
+{
+  "deployed_notebook_version": 2,
+  "deployed_bundle_sha256": "77e64c6a5440a283f6d4026bfd61571fa141529eccf7cdf47bddffbb35179a55",
+  "deployed_source_regression_report": "checks.json",
+  "deployed_adk_integration_report": "harness-01.json",
+  "newer_local_regression_report": "baseline-secret-fix/checks.json",
+  "newer_local_source_differences": [
+    "security_lab/gateway.py",
+    "tests/test_security.py"
+  ],
+  "newer_local_fix_in_cloud_source": false,
+  "note": "Do not attribute cloud measurements to an unexecuted source revision"
+}

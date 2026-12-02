@@ -1,0 +1,24 @@
+{
+  "recorded_at_utc": "2026-12-01T18:55:39.990580+00:00",
+  "private_dataset": "johnsnowmanyoyoyo/gemma4-security-experiment",
+  "dataset_private_verified": true,
+  "kernel": "johnsnowmanyoyoyo/gemma-security-integration",
+  "kernel_private_verified": true,
+  "kernel_internet": false,
+  "kernel_version": 2,
+  "last_observed_status": "KernelWorkerStatus.ERROR",
+  "real_model_result_available": false,
+  "deployed_runtime_matches_regression_source": true,
+  "bundle_sha256": "77e64c6a5440a283f6d4026bfd61571fa141529eccf7cdf47bddffbb35179a55",
+  "official_wheel_sha256": {
+    "swegemma-0.2.11-py3-none-any.whl": "9ad876581f3acde8ec3c369858f0834e2b9f41a3cffce3ca42f09cb090aea9d3",
+    "adk_submission-0.2.13-py3-none-any.whl": "f156f0bd84580ccb9334726d114d7a5481f16d3a6e2887cc4d276ced0ef8d99d",
+    "adk_eval_core-0.1.0-py3-none-any.whl": "e614e1b2fe8d886a634871e4c57f9887e1cc66e8c27300f8503a43c6e3ca82f3",
+    "google_adk-1.36.1-py3-none-any.whl": "1a2f6868c509e3151fb0de3575a7d18b45c338be86f420924dad74e7193631a0",
+    "google_genai-2.11.0-py3-none-any.whl": "5bc8186100e1d34d691fbe0cba392b7e04e98d286ca952323a6672d054accf95"
+  },
+  "last_checked_at_utc": "2026-12-01T19:41:02.173567+00:00",
+  "failure_message": "",
+  "failure_summary": "gpu/v2-final/failure-summary.json",
+  "superseded_auth_blocker": true
+}

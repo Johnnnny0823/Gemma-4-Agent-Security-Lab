@@ -1,0 +1,12 @@
+07:37:29Z johnsnowmanyoyoyo/gemma-security-integration has status "KernelWorkerStatus.RUNNING"
+07:42:32Z johnsnowmanyoyoyo/gemma-security-integration has status "KernelWorkerStatus.RUNNING"
+07:47:36Z johnsnowmanyoyoyo/gemma-security-integration has status "KernelWorkerStatus.RUNNING"
+07:52:39Z johnsnowmanyoyoyo/gemma-security-integration has status "KernelWorkerStatus.RUNNING"
+07:57:43Z johnsnowmanyoyoyo/gemma-security-integration has status "KernelWorkerStatus.RUNNING"
+08:02:47Z johnsnowmanyoyoyo/gemma-security-integration has status "KernelWorkerStatus.ERROR"
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)
+Output file downloaded to D:\AI-Workspace\test-output\gemma4-security-20261202\claude-next\gpu-v4\security-results/hardware.json
+Output file downloaded to D:\AI-Workspace\test-output\gemma4-security-20261202\claude-next\gpu-v4\security-results/installed-packages.txt
+Output file downloaded to D:\AI-Workspace\test-output\gemma4-security-20261202\claude-next\gpu-v4\security-results/scripted-harness.json
+Kernel log downloaded to D:\AI-Workspace\test-output\gemma4-security-20261202\claude-next\gpu-v4\gemma-security-integration.log 
+WATCH DONE

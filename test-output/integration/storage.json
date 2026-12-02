@@ -1,0 +1,9 @@
+{
+  "environment_path": "D:\\AI-Workspace\\cache\\gemma4-security-env",
+  "files": 22994,
+  "directories": 4177,
+  "content_bytes": 715219669,
+  "allocation_unit_bytes": 262144,
+  "estimated_file_allocation_bytes": 6195249152,
+  "allocation_note": "Estimate excludes directories and filesystem metadata; shared uv cache is not included"
+}
